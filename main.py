@@ -9,7 +9,6 @@ from operations import (
 
 DATA_FILE = "data.json"
 
-
 def read_marks(prompt):
     while True:
         raw = input(prompt).strip()
@@ -126,3 +125,4 @@ def results_by_id(results):
 
 if __name__ == "__main__":
     main()
+
